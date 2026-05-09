@@ -1,0 +1,11 @@
+# Local config with secrets — never commit this
+config.js
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
